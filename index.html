@@ -117,7 +117,7 @@ var REVIEWS_URL=""; // link de Google Reviews
 var SPOTS=[]; // ["Nombre del lugar — zona", ...]
 var es=true;
 function wa(){var t=es?"Hola Breadz, quiero hacer un pedido":"Hi Breadz, I'd like to place an order";
-document.querySelectorAll(".wa").forEach(function(a){a.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)})}
+document.querySelectorAll(".wa").forEach(function(a){a.target="_blank";a.rel="noopener";a.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)})}
 if(REVIEWS_URL){document.getElementById("revbtn").href=REVIEWS_URL;document.getElementById("reviews").hidden=false}
 if(SPOTS.length){var ul=document.getElementById("spotlist");SPOTS.forEach(function(s){var li=document.createElement("li");li.textContent=s;ul.appendChild(li)});document.getElementById("spots").hidden=false}
 document.getElementById("lang").onclick=function(){es=!es;document.documentElement.lang=es?"es":"en";
